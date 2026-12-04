@@ -13,15 +13,15 @@
 
 ## Skill
 
-**Bahasa:** HTML · CSS · JavaScript · TypeScript
+**Bahasa:** HTML · CSS · JavaScript · TypeScript · PHP · Go
 
-**Frontend:** React · Tailwind CSS · Vite · Framer Motion
+**Frontend:** React · Astro · Tailwind CSS · Vite · Framer Motion · GSAP
 
-**Backend & data:** Supabase (Postgres, Auth, Storage) · REST API · Laravel (PHP)
+**Backend & data:** Supabase (Postgres, Auth, Storage) · REST API · Laravel · Livewire · SQLite
 
-**Pengujian:** Vitest · Testing Library · Playwright
+**Pengujian:** Vitest · Testing Library · Playwright · Pest
 
-**Tools:** Git · GitHub · Figma · VS Code · IntelliJ IDEA · Vercel · Cloudflare
+**Tools:** Git · GitHub · Figma · VS Code · IntelliJ IDEA · Vercel · Cloudflare Pages
 
 ## Proyek pilihan
 
@@ -29,6 +29,7 @@
 |---|---|---|
 | [KopiSan](https://github.com/SandeyYanuar/kopisan-kasir-app) · [demo](https://kopisan.vercel.app) · [halaman promosi](https://kopisan-web-promo.vercel.app) | Aplikasi kasir coffee shop untuk tablet: PIN kasir, keranjang, pembayaran, struk, dan ringkasan penjualan | React, TypeScript, Supabase, Playwright |
 | [sanmusic](https://github.com/SandeyYanuar/sanmusic) · [demo](https://sanmusic.vercel.app) | Perpustakaan musik pribadi: unggah MP3 dan video, lalu putar dari perangkat mana pun | React, TypeScript, Supabase |
+| [Sunny Rent Car](https://github.com/SandeyYanuar/sunny-rent-car) · [demo](https://sunny-rental.pages.dev/) | Halaman promosi rental mobil di Jakarta, pemesanan lewat WhatsApp | Astro, Tailwind CSS, GSAP |
 | [Kontrakan](https://github.com/SandeyYanuar/Kontrakan) | Pengelolaan rumah kontrakan: tagihan sewa otomatis, bukti transfer, kuitansi PDF, laporan kerusakan | Laravel, Livewire, Tailwind CSS |
 | [Absensi Sekolah](https://github.com/SandeyYanuar/absensi-face-recognition) | Absensi sekolah dari mesin pengenal wajah, dengan laporan bulanan PDF | Laravel, Go |
 | [Portofolio](https://sandeydev.vercel.app) | Sembilan demo antarmuka interaktif: form login beranimasi, verifikasi OTP, animasi bergaya anime | React, TypeScript, Framer Motion |
