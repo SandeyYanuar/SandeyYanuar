@@ -1,16 +1,40 @@
-## Hi there 👋
+# Halo, saya Sande Yanuar 👋
 
-<!--
-**SandeyYanuar/SandeyYanuar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Junior Frontend Developer** dari Jakarta, Indonesia. Saya membangun antarmuka web yang rapi, cepat, dan enak dipakai, dan senang mengerjakan detail kecil seperti animasi dan interaksi.
 
-Here are some ideas to get you started:
+🌐 Portofolio: **[sandeydev.vercel.app](https://sandeydev.vercel.app)** · ✉️ [yanuarsandey28@gmail.com](mailto:yanuarsandey28@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/sande-yanuar-setia)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Yang saya kerjakan
+
+- Antarmuka web dengan **React** dan **TypeScript**
+- Animasi dan interaksi dengan **CSS**, **SVG**, dan **Framer Motion**
+- Aplikasi lengkap dengan login, basis data, dan aturan akses di **Supabase**
+- Kode yang diuji: uji unit, uji komponen, dan uji browser
+
+## Skill
+
+**Bahasa:** HTML · CSS · JavaScript · TypeScript
+
+**Frontend:** React · Tailwind CSS · Vite · Framer Motion
+
+**Backend & data:** Supabase (Postgres, Auth, Storage) · REST API · Laravel (PHP)
+
+**Pengujian:** Vitest · Testing Library · Playwright
+
+**Tools:** Git · GitHub · Figma · VS Code · IntelliJ IDEA · Vercel · Cloudflare
+
+## Proyek pilihan
+
+| Proyek | Tentang | Teknologi |
+|---|---|---|
+| [KopiSan](https://github.com/SandeyYanuar/kopisan-kasir-app) · [demo](https://kopisan.vercel.app) · [halaman promosi](https://kopisan-web-promo.vercel.app) | Aplikasi kasir coffee shop untuk tablet: PIN kasir, keranjang, pembayaran, struk, dan ringkasan penjualan | React, TypeScript, Supabase, Playwright |
+| [sanmusic](https://github.com/SandeyYanuar/sanmusic) · [demo](https://sanmusic.vercel.app) | Perpustakaan musik pribadi: unggah MP3 dan video, lalu putar dari perangkat mana pun | React, TypeScript, Supabase |
+| [Kontrakan](https://github.com/SandeyYanuar/Kontrakan) | Pengelolaan rumah kontrakan: tagihan sewa otomatis, bukti transfer, kuitansi PDF, laporan kerusakan | Laravel, Livewire, Tailwind CSS |
+| [Absensi Sekolah](https://github.com/SandeyYanuar/absensi-face-recognition) | Absensi sekolah dari mesin pengenal wajah, dengan laporan bulanan PDF | Laravel, Go |
+| [Portofolio](https://sandeydev.vercel.app) | Sembilan demo antarmuka interaktif: form login beranimasi, verifikasi OTP, animasi bergaya anime | React, TypeScript, Framer Motion |
+
+## Sedang saya dalami
+
+Performa web, aksesibilitas, dan desain UX/UI.
+
+Terbuka untuk kesempatan kerja dan kolaborasi. Hubungi saya lewat email di atas.
