@@ -4,12 +4,20 @@
 
 🌐 Portofolio: **[sandeydev.vercel.app](https://sandeydev.vercel.app)** · ✉️ [yanuarsandey28@gmail.com](mailto:yanuarsandey28@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/sande-yanuar-setia)
 
+## Pengalaman
+
+**Software Engineer dan QA · TRIX Studio, Dubai** (Februari 2023 – Oktober 2026)
+
+- **Software Engineer** (Februari 2023 – Oktober 2025): memperbaiki CSS dan tata letak agar responsif, menambah fitur promosi di website, serta mengelola domain, DNS, dan rule WAF di Cloudflare.
+- **QA** (November 2025 – Oktober 2026): menyusun test case, menjalankan functional test sebelum rilis, melaporkan bug, serta melakukan retest dan regression test.
+
 ## Yang saya kerjakan
 
 - Antarmuka web dengan **React** dan **TypeScript**
 - Animasi dan interaksi dengan **CSS**, **SVG**, dan **Framer Motion**
 - Aplikasi lengkap dengan login, basis data, dan aturan akses di **Supabase**
 - Kode yang diuji: uji unit, uji komponen, dan uji browser
+- Pengujian manual dan otomatis: test case, laporan bug, dan regression test
 
 ## Skill
 
@@ -19,9 +27,9 @@
 
 **Backend & data:** Supabase (Postgres, Auth, Storage) · REST API · Laravel · Livewire · SQLite
 
-**Pengujian:** Vitest · Testing Library · Playwright · Pest
+**Pengujian:** Vitest · Testing Library · Playwright · Puppeteer · Pest · Functional test · Regression test
 
-**Tools:** Git · GitHub · Figma · VS Code · IntelliJ IDEA · Vercel · Cloudflare Pages
+**Tools:** Git · GitHub · VS Code · Vercel · Cloudflare (DNS, WAF, Pages)
 
 ## Proyek pilihan
 
@@ -32,7 +40,7 @@
 | [Sunny Rent Car](https://github.com/SandeyYanuar/sunny-rent-car) · [demo](https://sunny-rental.pages.dev/) | Halaman promosi rental mobil di Jakarta, pemesanan lewat WhatsApp | Astro, Tailwind CSS, GSAP |
 | [Kontrakan](https://github.com/SandeyYanuar/Kontrakan) | Pengelolaan rumah kontrakan: tagihan sewa otomatis, bukti transfer, kuitansi PDF, laporan kerusakan | Laravel, Livewire, Tailwind CSS |
 | [Absensi Sekolah](https://github.com/SandeyYanuar/absensi-face-recognition) | Absensi sekolah dari mesin pengenal wajah, dengan laporan bulanan PDF | Laravel, Go |
-| [Portofolio](https://sandeydev.vercel.app) | Sembilan demo antarmuka interaktif: form login beranimasi, verifikasi OTP, animasi bergaya anime | React, TypeScript, Framer Motion |
+| [Portofolio](https://sandeydev.vercel.app) | Dua belas demo antarmuka interaktif: form login beranimasi, verifikasi OTP, animasi bergaya anime | React, TypeScript, Framer Motion |
 
 ## Sedang saya dalami
 
